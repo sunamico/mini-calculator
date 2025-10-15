@@ -1,4 +1,0 @@
-/home/sunami/mini_project/build/CMakeFiles/calc.dir
-/home/sunami/mini_project/build/CMakeFiles/main.dir
-/home/sunami/mini_project/build/CMakeFiles/edit_cache.dir
-/home/sunami/mini_project/build/CMakeFiles/rebuild_cache.dir
